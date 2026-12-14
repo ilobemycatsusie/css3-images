@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Imagery Shortcuts</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border: 1px solid #ccc;
+      width: 340px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+
+    img {
+      width: 300px;
+      height: auto;
+    }
+
+    .penguins {
+      border-radius: 50%;
+      filter: sepia(60%);
+    }
+
+    .field {
+      width: 240px;
+      filter: grayscale(100%);
+      border: 30px solid transparent;
+      border-image: url("tic-tac-toe.png") 33% round;
+    }
+
+    .dino {
+      filter: hue-rotate(150deg) drop-shadow(8px 8px 6px #444);
+    }
+
+    .seagull-box {
+      width: 300px;
+      margin: 0 auto;
+      padding: 10px 0;
+      background: linear-gradient(to bottom, #6ba4ff, #e6f0ff);
+    }
+
+    .butterfly {
+      border-radius: 25px;
+      filter: invert(100%);
+    }
+
+    .stage-box {
+      position: relative;
+      width: 300px;
+      margin: 0 auto;
+    }
+
+    .stage {
+      filter: blur(2px) brightness(80%);
+    }
+
+    .stage-text {
+      position: absolute;
+      top: 42%;
+      left: 0;
+      width: 100%;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px black;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS3 Imagery Shortcuts</h1>
+
+  <div class="card">
+    <img src="penguins.jpg" class="penguins" alt="Penguins">
+  </div>
+
+  <div class="card">
+    <img src="football_field.jpg" class="field" alt="Football Field">
+  </div>
+
+  <div class="card">
+    <img src="dinosaur.png" class="dino" alt="Dinosaur">
+  </div>
+
+  <div class="card">
+    <div class="seagull-box">
+      <img src="seagull.png" alt="Seagull">
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="butterfly.jpg" class="butterfly" alt="Butterfly">
+  </div>
+
+  <div class="card">
+    <div class="stage-box">
+      <img src="theater_stage.jpg" class="stage" alt="Theater Stage">
+      <div class="stage-text">Presenting</div>
+    </div>
+  </div>
+
+</body>
+</html>
